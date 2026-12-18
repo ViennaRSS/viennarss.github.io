@@ -7,14 +7,14 @@
 		<language>en-us</language>
 		<copyright>Copyright 2010-2025, Steve Palmer and contributors</copyright>
 		<item>
-			<title>Vienna 3.11.0 Beta 6 :59bb8e1b:</title>
-			<pubDate>Sun, 25 Oct 2026 16:48:43 +0000</pubDate>
-			<link>https://github.com/ViennaRSS/vienna-rss/releases/tag/v%2F3.11.0_beta6</link>
-			<sparkle:version>9351</sparkle:version>
-			<sparkle:shortVersionString>3.11.0 Beta 6 :59bb8e1b:</sparkle:shortVersionString>
+			<title>Vienna 3.11.0 Beta 7 :b9ab541d:</title>
+			<pubDate>Thu, 17 Dec 2026 23:35:17 +0000</pubDate>
+			<link>https://github.com/ViennaRSS/vienna-rss/releases/tag/v%2F3.11.0_beta7</link>
+			<sparkle:version>9376</sparkle:version>
+			<sparkle:shortVersionString>3.11.0 Beta 7 :b9ab541d:</sparkle:shortVersionString>
 			<sparkle:minimumSystemVersion>10.15.0</sparkle:minimumSystemVersion>
-			<enclosure url="https://downloads.sourceforge.net/project/vienna-rss/v_3.11.0_beta6/Vienna3.11.0_beta6.dmg" sparkle:edSignature="GnrMK5P/QSrZs5nqfB+s9PLbi5yQShcBTs2ybRpt+NCBsijFODt3KFmf5cvVY2Jl+EmmCOlMuo5mHh67t/KeAQ==" length="5760971" type="application/octet-stream" />
-			<sparkle:releaseNotesLink>https://www.vienna-rss.com/sparkle-files/noteson3.11.0_beta6.html</sparkle:releaseNotesLink>
+			<enclosure url="https://downloads.sourceforge.net/project/vienna-rss/v_3.11.0_beta7/Vienna3.11.0_beta7.dmg" sparkle:edSignature="bzeBhemejriUePJUATj5JOX5FfjzSugwIxfxGK2X3toxeynvQO82QnJYGkSJPKk5x1ztulLuphoywrY0TmkYDA==" length="5758261" type="application/octet-stream" />
+			<sparkle:releaseNotesLink>https://www.vienna-rss.com/sparkle-files/noteson3.11.0_beta7.html</sparkle:releaseNotesLink>
 		</item>
 		<item>
 			<title>Vienna 3.10.8 :0294d207:</title>
